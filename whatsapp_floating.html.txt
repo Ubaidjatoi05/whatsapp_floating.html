@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WhatsApp Floating Button</title>
+
+<style>
+.whatsapp-float {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+}
+
+.whatsapp-float img {
+  width: 55px;
+  height: 55px;
+}
+
+.whatsapp-text {
+  background: #25D366;
+  color: white;
+  padding: 10px 14px;
+  margin-left: 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  white-space: nowrap;
+}
+</style>
+</head>
+
+<body>
+
+<a class="whatsapp-float"
+   href="https://wa.me/923156143660?text=Hello%20I%20want%20to%20plan%20a%20China%20tour"
+   target="_blank">
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+
+  <div class="whatsapp-text">
+    Chat with us
+  </div>
+</a>
+
+</body>
+</html>
